@@ -1,0 +1,2 @@
+# servidor
+program boys smp
